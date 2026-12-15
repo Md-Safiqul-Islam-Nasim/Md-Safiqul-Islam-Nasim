@@ -1,28 +1,18 @@
-<!--
-  GitHub Profile README
-  Replace YOUR_GITHUB_USERNAME with your actual GitHub username.
-  Replace project repository URLs with your real public repositories.
--->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=190&section=header&text=Md%20Safiqul%20Islam%20Nasim&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Software%20Engineer%20%7C%20Full-Stack%20Developer&descSize=15&descAlignY=65&descColor=A5B4FC" width="100%" alt="Md Safiqul Islam Nasim"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=180&section=header&text=Md%20Safiqul%20Islam%20Nasim&fontSize=34&fontColor=FFFFFF&fontAlignY=42&desc=Backend%20Software%20Engineer&descSize=16&descAlignY=65&descColor=A5B4FC" width="100%" alt="Profile header"/>
+<br/>
 
-### Backend Software Engineer | Full-Stack Developer
+### Software Engineer | Backend Development
 
 Building reliable backend systems, scalable web applications, and practical software solutions.
 
 <br/>
 
-<a href="https://md-safiqul-islam-nasim.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/md-safiqul-islam-nasim/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+<a href="https://md-safiqul-islam-nasim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/md-safiqul-islam-nasim/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/Md-Safiqul-Islam-Nasim"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
@@ -30,126 +20,121 @@ Building reliable backend systems, scalable web applications, and practical soft
 
 ## About Me
 
-I'm a Backend Software Engineer at **Codeware Limited**, focused on developing reliable, maintainable, and scalable software applications.
+I'm a Software Engineer at **Codeware Limited**, passionate about building reliable, maintainable, and scalable software applications.
 
-My primary expertise is in **PHP and Laravel**, with experience building backend services, RESTful APIs, database-driven applications, authentication systems, and third-party integrations.
+My primary focus is backend development using **PHP and Laravel**. I enjoy designing RESTful APIs, developing database-driven applications, implementing authentication systems, and integrating third-party services.
 
-I enjoy understanding real-world business problems and translating them into practical software solutions. I also have a background in competitive programming, which has strengthened my problem-solving and analytical thinking.
+With a background in competitive programming, I enjoy solving complex problems and continuously improving my engineering skills.
 
-- 💼 Backend Software Engineer at Codeware Limited.
-- ⚙️ Primary focus: Laravel, PHP and backend engineering.
+- 💼 Software Engineer at Codeware Limited.
+- ⚙️ Primary focus: PHP, Laravel and Backend Engineering.
 - 🏗️ Interested in scalable application architecture and database design.
 - 🔌 Experienced in REST API development and third-party integrations.
-- 🧠 Background in competitive programming and algorithmic problem-solving.
-- 🌱 Currently exploring Java, Spring Boot and modern software architecture.
-- 🤝 Interested in meaningful collaborations and challenging engineering projects.
+- 🧠 Background in competitive programming and problem-solving.
+- 🌱 Exploring Java, Spring Boot and modern software architecture.
+- 🤝 Interested in meaningful collaborations and challenging projects.
 
 ---
 
-## Technical Expertise
+## Technical Skills
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,java,cpp,python,js&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=php,java,cpp,python,js&theme=dark" alt="Programming Languages"/>
 </p>
 
 ### Frameworks & Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,spring,nodejs,dotnet&theme=dark" alt="Frameworks"/>
+<img src="https://skillicons.dev/icons?i=laravel,spring,nodejs&theme=dark" alt="Frameworks"/>
 </p>
 
 ### Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,linux,nginx&theme=dark" alt="Databases and infrastructure"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,linux,nginx&theme=dark" alt="Databases and Infrastructure"/>
 </p>
 
-### Tools & Platforms
+### Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker&theme=dark" alt="Development tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" alt="Development Tools"/>
 </p>
 
-### Core Engineering Skills
+### Core Engineering Expertise
 
-| Area | Expertise |
+| Area | Technologies |
 |---|---|
-| Backend Development | Laravel, PHP, REST APIs |
+| Backend Development | PHP, Laravel, REST APIs |
 | Authentication | JWT, RBAC, Social Authentication |
-| Database | MySQL, PostgreSQL, Database Design |
+| Database | MySQL, PostgreSQL |
 | Integrations | Payment APIs, Firebase, Third-party APIs |
-| Development Practices | Git, Debugging, API Testing |
-| Infrastructure | Linux, Nginx, Server Deployment |
+| Development | Git, Debugging, API Testing |
+| Infrastructure | Linux, Nginx, Deployment |
 
 ---
 
-## Selected Projects
+## Featured Projects
 
-A selection of software projects focused on solving practical problems through technology.
+### 01. Abash — Property Management System
 
-### 01 — Abash | Property Management System
+A property management platform designed to simplify everyday operations for property owners and apartment managers.
 
-A property management platform designed to simplify daily operations for property owners and apartment managers.
-
-**Key capabilities**
+**Key Features**
 - Building, flat and tenant management.
 - Monthly rent billing and collection.
-- Rent due tracking and payment management.
+- Rent due tracking.
+- Payment management.
 - Digital records and financial reporting.
 
-**Stack:** Laravel · PHP · MySQL
+**Technology:** Laravel · PHP · MySQL
 
-[Explore Project →](YOUR_ABASH_REPOSITORY_URL)
-
-### 02 — Inventory Management System
-
-A business management solution focused on helping shop owners manage products, stock, sales, employees and operational expenses.
-
-**Key capabilities**
-- Product and inventory tracking.
-- Sales and stock management.
-- Employee and salary management.
-- Expense tracking and reporting.
-
-**Stack:** Laravel · PHP · MySQL
-
-[Explore Project →](YOUR_INVENTORY_REPOSITORY_URL)
-
-### 03 — Smart Tour Guide
-
-An application project focused on providing useful tourism-related information and improving the travel experience.
-
-**Stack:** Dart
-
-[Explore Project →](YOUR_SMART_TOUR_GUIDE_REPOSITORY_URL)
-
-> More projects and experiments are available in my repositories.
+[View Repository →](https://github.com/Md-Safiqul-Islam-Nasim/Abash)
 
 ---
 
-## Problem Solving & Competitive Programming
+### 02. Smart Tour Guide
+
+A tourism-focused application developed to provide useful travel-related information and improve the overall travel experience.
+
+**Technology:** Dart
+
+[View Repository →](https://github.com/Md-Safiqul-Islam-Nasim/Smart_Tour_Guide)
+
+---
+
+### 03. Competitive Programming
+
+A collection of competitive programming practice and problem-solving work focused on algorithms, data structures and logical thinking.
+
+**Technology:** C++
+
+[Explore Repository →](https://github.com/Md-Safiqul-Islam-Nasim/CP)
+
+---
+
+## Engineering Interests
+
+I'm continuously improving my knowledge and exploring areas that help me become a better software engineer.
+
+- Advanced Laravel development and application architecture.
+- Java and Spring Boot.
+- Database design and query optimization.
+- Scalable backend systems.
+- Clean code and maintainable software design.
+- Performance optimization and API security.
+
+---
+
+## Problem Solving & Achievements
 
 I have a background in competitive programming and algorithmic problem-solving.
 
-I enjoy working on problems involving data structures, algorithms, logical reasoning and computational efficiency.
-
-**Certifications & Credentials**
-
-- Java (Basic) — HackerRank
-- Problem Solving (Basic) — HackerRank
-- ICPC ID — International Collegiate Programming Contest
-
----
-
-## Currently Learning & Exploring
-
-- Advanced Laravel architecture and application optimization.
-- Java and Spring Boot.
-- Database performance and query optimization.
-- Scalable backend systems and distributed architecture.
-- Clean code, maintainability and software design principles.
+**Credentials**
+- HackerRank — Java (Basic).
+- HackerRank — Problem Solving (Basic).
+- ICPC ID.
 
 ---
 
@@ -157,13 +142,13 @@ I enjoy working on problems involving data structures, algorithms, logical reaso
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Md-Safiqul-Islam-Nasim&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Safiqul-Islam-Nasim&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Md-Safiqul-Islam-Nasim&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -171,19 +156,15 @@ I enjoy working on problems involving data structures, algorithms, logical reaso
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, exchanging technical ideas, collaborating on interesting projects, and exploring opportunities to build useful software.
+I'm always open to connecting with developers, exchanging technical ideas, collaborating on interesting projects, and exploring opportunities to build meaningful software.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/md-safiqul-islam-nasim/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://md-safiqul-islam-nasim.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/md-safiqul-islam-nasim/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<a href="https://md-safiqul-islam-nasim.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+
+<a href="https://github.com/Md-Safiqul-Islam-Nasim"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
