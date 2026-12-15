@@ -75,44 +75,7 @@ With a background in competitive programming, I enjoy solving complex problems a
 
 ---
 
-## Featured Projects
 
-### 01. Abash — Property Management System
-
-A property management platform designed to simplify everyday operations for property owners and apartment managers.
-
-**Key Features**
-- Building, flat and tenant management.
-- Monthly rent billing and collection.
-- Rent due tracking.
-- Payment management.
-- Digital records and financial reporting.
-
-**Technology:** Laravel · PHP · MySQL
-
-[View Repository →](https://github.com/Md-Safiqul-Islam-Nasim/Abash)
-
----
-
-### 02. Smart Tour Guide
-
-A tourism-focused application developed to provide useful travel-related information and improve the overall travel experience.
-
-**Technology:** Dart
-
-[View Repository →](https://github.com/Md-Safiqul-Islam-Nasim/Smart_Tour_Guide)
-
----
-
-### 03. Competitive Programming
-
-A collection of competitive programming practice and problem-solving work focused on algorithms, data structures and logical thinking.
-
-**Technology:** C++
-
-[Explore Repository →](https://github.com/Md-Safiqul-Islam-Nasim/CP)
-
----
 
 ## Engineering Interests
 
